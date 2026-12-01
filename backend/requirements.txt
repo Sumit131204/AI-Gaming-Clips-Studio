@@ -1,0 +1,28 @@
+fastapi==0.115.14
+uvicorn[standard]==0.34.3
+python-multipart==0.0.20
+websockets==14.2
+aiofiles==24.1.0
+pydantic==2.11.5
+pydantic-settings==2.9.1
+
+# Video & Audio
+opencv-python==4.10.0.84
+librosa==0.10.2
+soundfile==0.12.1
+numpy==1.26.4
+scipy==1.13.1
+
+# Scene detection
+scenedetect[opencv]==0.6.4
+
+# AI / Transcription
+faster-whisper==1.1.1
+
+# Utilities
+pillow==11.2.1
+httpx==0.28.1
+requests==2.32.3
+psutil==6.1.1
+tqdm==4.67.1
+python-dotenv==1.1.0
